@@ -103,5 +103,12 @@
   "lat": 46.68405,
   "lon": 6.35107,
   "image": "galerie/dent_de_vaulion.webp"
+ },
+ {
+  "name": "Weisshorn",
+  "altitude": 4505,
+  "lat": 46.10125,
+  "lon": 7.71606,
+  "image": "galerie/weisshorn.webp"
  }
 ]
