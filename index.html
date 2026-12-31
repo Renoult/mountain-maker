@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make Your Own Mountain — 3D print &amp; laser cut relief generator</title>
+<meta name="description" content="Pick any mountain and download a 3D-printable relief (STL) or laser-cut contour layers (SVG, DXF). Free, runs in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Make your own mountain</h1>
+  <p>Pick any place on Earth and download a 3D-printable relief or laser-cut contour layers. Everything is computed in your browser.</p>
+</header>
+<main>
+  <section class="view">
+    <div class="map"><canvas id="map" width="640" height="640" aria-label="Relief preview. Drag to move, scroll to zoom."></canvas>
+      <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div></div>
+    <p id="status" role="status">Loading…</p>
+    <canvas id="stack" width="640" height="420" aria-label="Preview of the stacked layers"></canvas>
+  </section>
+  <form id="form">
+    <fieldset><legend>1. Place</legend>
+      <label>Famous peaks <select id="preset"></select></label>
+      <label>Search in Switzerland <input id="search" type="search" placeholder="e.g. Eiger" autocomplete="off"></label>
+      <ul id="results"></ul>
+      <label>Or paste coordinates (lat, lon) <input id="coords" inputmode="decimal"></label>
+      <label>Area width <output id="spanOut"></output><input id="span" type="range" min="1" max="30" step="0.5" value="4"></label>
+    </fieldset>
+    <fieldset><legend>2. Model</legend>
+      <label>Name on the model <input id="label" maxlength="34"></label>
+      <label>Width <output id="sizeOut"></output><input id="size" type="range" min="60" max="250" step="5" value="140"></label>
+    </fieldset>
+    <fieldset><legend>3a. 3D print</legend>
+      <label>Height exaggeration <output id="exagOut"></output><input id="exag" type="range" min="1" max="3" step="0.1" value="1.3"></label>
+      <label>Base thickness <output id="baseOut"></output><input id="base" type="range" min="1.5" max="8" step="0.5" value="3"></label>
+      <button type="button" id="dlStl">Download STL</button>
+    </fieldset>
+    <fieldset><legend>3b. Laser cut</legend>
+      <label>Number of layers <output id="countOut"></output><input id="count" type="range" min="5" max="24" value="12"></label>
+      <label>Wood thickness (mm) <input id="wood" type="number" min="1" max="10" step="0.1" value="3"></label>
+      <label>Sheet size <select id="sheet"><option value="300x200">300 × 200 mm</option><option value="310x250" selected>310 × 250 mm (Bambu H2D)</option><option value="400x400">400 × 400 mm</option><option value="600x400">600 × 400 mm</option></select></label>
+      <p id="stats"></p>
+      <button type="button" id="dlLaser">Download SVG + DXF (zip)</button>
+      <p class="hint">Red = cut, blue = score. No kerf compensation is applied: set it in your laser software. The name is engraved in a single-line font.</p>
+    </fieldset>
+    <button type="button" id="share">Copy link to this mountain</button>
+  </form>
+</main>
+<section id="gallery" hidden><h2>Ready-made Swiss peaks</h2><p>New peaks are added over time. Click one to open it in the generator.</p><div id="cards"></div></section>
+<footer>
+  <p>Elevation: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> (<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">source attribution</a>: SRTM, EU-DEM produced using Copernicus data and information funded by the European Union, 3DEP and others). Gallery models and place search: © swisstopo. Keep these credits when you publish a model.</p>
+  <p>Built with AI assistance. These are decorative models, not maps for navigation.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

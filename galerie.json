@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Matterhorn",
+  "altitude": 4477,
+  "lat": 45.97755,
+  "lon": 7.65862,
+  "image": "galerie/cervin.webp"
+ },
+ {
+  "name": "Eiger",
+  "altitude": 3967,
+  "lat": 46.5776,
+  "lon": 8.00528,
+  "image": "galerie/eiger.webp"
+ },
+ {
+  "name": "Jungfrau",
+  "altitude": 4158,
+  "lat": 46.53676,
+  "lon": 7.96261,
+  "image": "galerie/jungfrau.webp"
+ },
+ {
+  "name": "Finsteraarhorn",
+  "altitude": 4274,
+  "lat": 46.53735,
+  "lon": 8.1261,
+  "image": "galerie/finsteraarhorn.webp"
+ },
+ {
+  "name": "Aletschhorn",
+  "altitude": 4193,
+  "lat": 46.46516,
+  "lon": 7.99358,
+  "image": "galerie/aletschhorn.webp"
+ },
+ {
+  "name": "Bietschhorn",
+  "altitude": 3934,
+  "lat": 46.39155,
+  "lon": 7.85077,
+  "image": "galerie/bietschhorn.webp"
+ },
+ {
+  "name": "Dent Blanche",
+  "altitude": 4357,
+  "lat": 46.03418,
+  "lon": 7.6119,
+  "image": "galerie/dent_blanche.webp"
+ },
+ {
+  "name": "Piz Bernina",
+  "altitude": 4049,
+  "lat": 46.38235,
+  "lon": 9.90804,
+  "image": "galerie/piz_bernina.webp"
+ },
+ {
+  "name": "Titlis",
+  "altitude": 3238,
+  "lat": 46.77202,
+  "lon": 8.43781,
+  "image": "galerie/titlis.webp"
+ },
+ {
+  "name": "Pilatus",
+  "altitude": 2128,
+  "lat": 46.97386,
+  "lon": 8.24115,
+  "image": "galerie/pilatus.webp"
+ },
+ {
+  "name": "Rigi",
+  "altitude": 1797,
+  "lat": 47.05605,
+  "lon": 8.48503,
+  "image": "galerie/rigi.webp"
+ },
+ {
+  "name": "Grosser Mythen",
+  "altitude": 1898,
+  "lat": 47.0297,
+  "lon": 8.68884,
+  "image": "galerie/grosser_mythen.webp"
+ },
+ {
+  "name": "Niesen",
+  "altitude": 2362,
+  "lat": 46.64622,
+  "lon": 7.65237,
+  "image": "galerie/niesen.webp"
+ },
+ {
+  "name": "Le Moléson",
+  "altitude": 2003,
+  "lat": 46.54882,
+  "lon": 7.0171,
+  "image": "galerie/moleson.webp"
+ },
+ {
+  "name": "Dent de Vaulion",
+  "altitude": 1483,
+  "lat": 46.68405,
+  "lon": 6.35107,
+  "image": "galerie/dent_de_vaulion.webp"
+ }
+]
